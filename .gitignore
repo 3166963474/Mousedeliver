@@ -1,0 +1,7 @@
+# Keil build output and per-user µVision layout
+/MDK-ARM/Mousedeliver/
+*.uvguix.*
+
+# Local logs and captures
+*.log
+*.pcap
